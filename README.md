@@ -15,11 +15,13 @@
 - [Neolab and Emerging AI Lab Tracker](https://cleverhack.com/neolab-and-emerging-ai-lab-tracker)
 - [AI Research & AI Safety Programs Map](https://cleverhack.com/ai-research-ai-safety-ai-talent)
 - [Who Tests The Frontier AI Labs? What We Know](https://cleverhack.com/who-tests-the-frontier-ai-labs-evaluators)
+- [NVIDIA's Market Position and the Up-and-Coming AI Hardware Competitors](https://cleverhack.com/nvidia-market-position-ai-hardware-competitors)
 - [AI Coding Landscape 2026](https://cleverhack.com/ai-coding-landscape)
 - [The Urgency of Open Source AI](https://cleverhack.com/the-urgency-of-open-source-ai)
 - [Global AI Regulations: A Comprehensive Roundup](https://cleverhack.com/global-ai-regulations-a-comprehensive-2026-roundup)
 - [The Great Frontier AI Lab Product War Is Just Beginning](https://cleverhack.com/the-great-frontier-ai-lab-product-war-is-just-beginning)
 - [Accelerators, Incubators, Residencies and Other Programs for 2026 AI Startup Founders](https://cleverhack.com/2026-ai-startup-founder-resources)
+
 
 
 
