@@ -1,6 +1,6 @@
-### Welcome (Fall 2026 version)
+### Welcome (Late 2026 version)
 
-- Ask me about artificial intelligence, frontier AI, frontier AI labs & neolabs, community building for researchers and developers, the AI startup and venture capital ecosystem, tech, or open source.  
+- Ask me about artificial intelligence, frontier AI, frontier AI labs & neolabs, community building for AI researchers and developers, the AI startup and venture capital ecosystem, tech, or open source.  
 
 - I greatly enjoy speaking with AI researchers, builders, and investors. Contact me if you want to work together.
 
@@ -21,13 +21,6 @@
 - [Global AI Regulations: A Comprehensive Roundup](https://cleverhack.com/global-ai-regulations-a-comprehensive-2026-roundup)
 - [The Great Frontier AI Lab Product War Is Just Beginning](https://cleverhack.com/the-great-frontier-ai-lab-product-war-is-just-beginning)
 - [Accelerators, Incubators, Residencies and Other Programs for 2026 AI Startup Founders](https://cleverhack.com/2026-ai-startup-founder-resources)
-
-
-
-
-
-
-
 
 
 
